@@ -39,7 +39,7 @@ function App() {
     setError("");
 
     try {
-      const url = `http://localhost:5000/api/reddit/${encodeURIComponent(
+      const url = `https://reddit-vibe-check-g00h.onrender.com/api/reddit/${encodeURIComponent(
         subreddit.trim()
       )}/hot`;
 
