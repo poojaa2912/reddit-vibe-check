@@ -1,32 +1,63 @@
-# React + TypeScript + Vite
+# Reddit Vibe Check
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A full-stack web application that analyzes the sentiment of posts from a Reddit subreddit and displays the results in a clean dashboard.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Analyze any subreddit
+- Fetch Reddit posts
+- Sentiment analysis using the `sentiment` npm package
+- Positive, negative, and neutral classification
+- Sentiment distribution
+- Display analyzed posts
+- Show post score and author
+- Open posts directly on Reddit
+- Responsive UI
+- Error handling for unavailable Reddit requests
+- Fallback handling when Reddit rate-limits requests
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
 
-## Expanding the Oxlint configuration
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+### Backend
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+- Node.js
+- Express
+- TypeScript
+- CORS
+- Sentiment
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### APIs
+
+- Reddit RSS / Reddit public endpoints
+
+## Project Structure
+
+```text
+reddit-vibe-check/
+│
+├── backend/
+│   ├── src/
+│   │   └── server.ts
+│   ├── package.json
+│   └── tsconfig.json
+│
+├── src/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── ...
+│
+├── public/
+├── frontend/
+├── package.json
+├── package-lock.json
+├── vite.config.ts
+├── tsconfig.json
+├── .gitignore
+└── README.md
